@@ -56,5 +56,5 @@
 <h3 align="center">🔝 Top Contributed Repo</h3>
 
 <p align="center">
-  <img width="80%" src="https://github-contributor-stats.vercel.app/api?username=kipkorir-29019&limit=5&theme=yeblu&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" />
+  <img width="65%" src="https://github-contributor-stats.vercel.app/api?username=kipkorir-29019&limit=5&theme=yeblu&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" />
 </p>
