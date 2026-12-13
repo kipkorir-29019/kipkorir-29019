@@ -1,49 +1,60 @@
 
+<div align="center">
 
-<div class="det"><h3>Kipkorir Amos</h3>
-<p>Currently working on web development. </p>
-</div>
-<style>
-  *{
-    text-align: center;
-  }
-  .det h3{
-    font-weight: bold;
-    color: #D4AF37;
-  }
-  .det p{
-    margin-top: -10px;
-    color: greenyellow;
-  }
-  h3{
-    font-size: 30px;
-    color: #a3abb8;
-  }
-  .stack-badges{
-    padding: 10px 15% ;
-  }
-</style> 
+<h2>Kipkorir Amos</h2>
 
-<h3>🌐 Socials: </h3>
+<p>Currently working on web development.</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amos-kipkorir) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ngeno29019@gmail.com) 
-
-<h3> 💻 Tech Stack: </h3>
-
-<div class="stack-badges">
-
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)
+<img src="https://img.shields.io/badge/WEB_DEVELOPER-D4AF37?style=for-the-badge&labelColor=161b22" alt="Web Developer" />
 
 </div>
 
-<h3> 📊 GitHub Stats: </h3>
+---
 
-<p align="center" class="stat-img">
-  <img  width="32%" height="120" src="https://github-readme-stats.shion.dev/api?username=kipkorir-29019&theme=dark&hide_border=false&include_all_commits=true&count_private=false" alt="GitHub Stats" />
-  <img  width="32%" height="120" src="https://streak-stats.demolab.com/?user=kipkorir-29019&theme=dark&hide_border=false" alt="GitHub Streak" />
-  <img  width="32%" height="120" src="https://github-readme-stats.shion.dev/api/top-langs/?username=kipkorir-29019&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Most Used Languages" />
+<h3 align="center">🌐 Socials</h3>
+
+<p align="center">
+  <a href="https://linkedin.com/in/amos-kipkorir">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ngeno29019@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
-<h3> 🔝 Top Contributed Repo </h3>
+<h3 align="center">💻 Tech Stack</h3>
 
-![](https://github-contributor-stats.vercel.app/api?username=kipkorir-29019&limit=5&theme=yeblu&combine_all_yearly_contributions=true)
+<p align="center">
+  <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=plastic&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Python-3670A0?style=plastic&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/Netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=%2300C7B7" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Django-%23092E20.svg?style=plastic&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/NodeJS-6DA55F?style=plastic&logo=node.js&logoColor=white" alt="NodeJS" />
+  <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=plastic&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=plastic&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=plastic&logo=git&logoColor=white" alt="Git" />
+</p>
+
+---
+
+<h3 align="center">📊 GitHub Stats</h3>
+
+<p align="center">
+  <img width="32%" src="https://github-readme-stats.shion.dev/api?username=kipkorir-29019&theme=dark&hide_border=false&include_all_commits=true&count_private=false" alt="GitHub Stats" />
+  <img width="32%" src="https://streak-stats.demolab.com/?user=kipkorir-29019&theme=dark&hide_border=false" alt="GitHub Streak" />
+  <img width="32%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=kipkorir-29019&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Most Used Languages" />
+</p>
+
+---
+
+<h3 align="center">🔝 Top Contributed Repo</h3>
+
+<p align="center">
+  <img width="80%" src="https://github-contributor-stats.vercel.app/api?username=kipkorir-29019&limit=5&theme=yeblu&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" />
+</p>
