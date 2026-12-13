@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<h2>Kipkorir Amos</h2>
-
-<p>Currently working on web development.</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=70&text=Kipkorir%20Amos&fontSize=30&fontColor=D4AF37&fontAlign=50&fontAlignY=55" alt="Kipkorir Amos" />
+</p>
 
 <img src="https://img.shields.io/badge/WEB_DEVELOPER-D4AF37?style=for-the-badge&labelColor=161b22" alt="Web Developer" />
 
